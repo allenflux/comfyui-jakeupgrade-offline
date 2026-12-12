@@ -7,6 +7,7 @@
  */
 import { app } from "../../scripts/app.js";
 
+const _OFFLINE_VENDOR_BASE = new URL('./vendor/', import.meta.url).href;
 const ADV3DVIEWER_HTML = `<!DOCTYPE html>
 <html>
 <head>
@@ -631,9 +632,9 @@ const ADV3DVIEWER_HTML = `<!DOCTYPE html>
     <script type="importmap">
     {
         "imports": {
-            "three": "https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.module.js",
-			"three/addons/": "https://cdn.jsdelivr.net/npm/three@0.162.0/examples/jsm/",
-			"jszip": "https://esm.sh/jszip@3.10.1"
+            "three": "${_OFFLINE_VENDOR_BASE}three/three.module.js",
+			"three/addons/": "${_OFFLINE_VENDOR_BASE}three/jsm/",
+			"jszip": "${_OFFLINE_VENDOR_BASE}jszip/jszip.esm.js"
         }
     }
     </script>
