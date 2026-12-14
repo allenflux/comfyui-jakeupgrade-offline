@@ -1,4 +1,4 @@
-# ComfyUI-JakeUpgrade · 接线图册
+# JakeUpgrade · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)
 
@@ -18,15 +18,7 @@
 
 工作流标识 `OrbitLists to OrbitPoses JK`　·　菜单 `🐉 JK/🕒 3D`
 
-```mermaid
-flowchart LR
-    N["Orbit Lists to Orbit Poses JK"]
-    A["orbit_lists · ORBIT_CAMPOSES"] -->|必填| N
-    N -->|输出| Z["orbit_camposes · ORBIT_CAMPOSES"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Orbit Lists to Orbit Poses JK🐉 · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -39,15 +31,7 @@ flowchart LR
 
 工作流标识 `Orbit Poses JK`　·　菜单 `🐉 JK/🕒 3D`
 
-```mermaid
-flowchart LR
-    N["Orbit Poses JK"]
-    A["orbitpose_preset · COMBO<br/>azimuths · STRING<br/>elevations · STRING<br/>radius · STRING<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["orbit_lists · ORBIT_CAMPOSES<br/>orbit_camposes · ORBIT_CAMPOSES"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Orbit Poses JK🐉 · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -65,15 +49,7 @@ flowchart LR
 
 工作流标识 `OrbitPoses to OrbitLists JK`　·　菜单 `🐉 JK/🕒 3D`
 
-```mermaid
-flowchart LR
-    N["Orbit Poses to Orbit Lists JK"]
-    A["orbit_camposes · ORBIT_CAMPOSES"] -->|必填| N
-    N -->|输出| Z["orbit_lists · ORBIT_CAMPOSES"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Orbit Poses to Orbit Lists JK🐉 · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -86,17 +62,7 @@ flowchart LR
 
 工作流标识 `CR Apply ControlNet JK`　·　菜单 `🐉 JK/🕹️ ControlNet`
 
-```mermaid
-flowchart LR
-    N["Apply Control Net JK"]
-    A["base_positive · CONDITIONING<br/>base_negative · CONDITIONING<br/>effective_mask · BOOLEAN<br/>strength · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["image · IMAGE<br/>mask · MASK<br/>vae · VAE<br/>control_net · CONTROL_NET"] -->|可选| N
-    N -->|输出| Z["base_pos · CONDITIONING<br/>base_neg · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply Control Net JK🐉 · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -119,17 +85,7 @@ flowchart LR
 
 工作流标识 `CR Apply Multi-ControlNet Adv JK`　·　菜单 `🐉 JK/🕹️ ControlNet`
 
-```mermaid
-flowchart LR
-    N["Apply Multi-Control Net Adv JK"]
-    A["base_positive · CONDITIONING<br/>base_negative · CONDITIONING<br/>effective_mask · BOOLEAN"] -->|必填| N
-    B["mask · MASK<br/>vae · VAE<br/>controlnet_stack · CONTROL_NET_STACK"] -->|可选| N
-    N -->|输出| Z["base_pos · CONDITIONING<br/>base_neg · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply Multi-Control Net Adv JK🐉 · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -148,15 +104,7 @@ flowchart LR
 
 工作流标识 `CR ControlNet Loader JK`　·　菜单 `🐉 JK/🕹️ ControlNet`
 
-```mermaid
-flowchart LR
-    N["Control Net Loader JK"]
-    A["control_net_name · COMBO<br/>union_type · COMBO"] -->|必填| N
-    N -->|输出| Z["CONTROL_NET"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Control Net Loader JK🐉 · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -170,17 +118,7 @@ flowchart LR
 
 工作流标识 `CR Multi-ControlNet Param Stack JK`　·　菜单 `🐉 JK/🕹️ ControlNet`
 
-```mermaid
-flowchart LR
-    N["Multi-Control Net Param Stack JK"]
-    A["control_switch · BOOLEAN<br/>ControlNet_Unit_0 · BOOLEAN<br/>controlnet_strength_0 · FLOAT<br/>start_percent_0 · FLOAT<br/>另有 21 项"] -->|必填| N
-    B["controlnet_0 · CONTROL_NET<br/>image_0 · IMAGE<br/>controlnet_1 · CONTROL_NET<br/>image_1 · IMAGE<br/>另有 8 项"] -->|可选| N
-    N -->|输出| Z["CONTROLNET_STACK · CONTROL_NET_STACK<br/>ContrlNet_Switch · BOOLEAN<br/>ContrlNet0_Switch · BOOLEAN<br/>ContrlNet1_Switch · BOOLEAN<br/>另有 4 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Multi-Control Net Param Stack JK🐉 · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

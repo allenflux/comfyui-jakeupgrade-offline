@@ -1,4 +1,4 @@
-# ComfyUI-JakeUpgrade · 接线图册
+# JakeUpgrade · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `Random Beats JK`　·　菜单 `🐉 JK/⏳ Experiment`
 
-```mermaid
-flowchart LR
-    N["Random Beats JK"]
-    A["count · INT<br/>X_start · INT<br/>X_end · INT<br/>Y_start · INT<br/>另有 5 项"] -->|必填| N
-    N -->|输出| Z["BEATSTEXT · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Random Beats JK🐉 · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -50,15 +42,7 @@ flowchart LR
 
 工作流标识 `Cut Audio Cuts JK`　·　菜单 `🐉 JK/🎻 Audio`
 
-```mermaid
-flowchart LR
-    N["Cut Audio Cuts JK"]
-    A["audio · AUDIO<br/>scene_cuts · SCENECUTS"] -->|必填| N
-    N -->|输出| Z["audio · AUDIO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Cut Audio Cuts JK🐉 · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -72,15 +56,7 @@ flowchart LR
 
 工作流标识 `Cut Audio Index JK`　·　菜单 `🐉 JK/🎻 Audio`
 
-```mermaid
-flowchart LR
-    N["Cut Audio Index JK"]
-    A["audio · AUDIO<br/>scene_cuts · SCENECUTS<br/>index · INT"] -->|必填| N
-    N -->|输出| Z["audio · AUDIO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Cut Audio Index JK🐉 · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -95,17 +71,7 @@ flowchart LR
 
 工作流标识 `Cut Audio JK`　·　菜单 `🐉 JK/🎻 Audio`
 
-```mermaid
-flowchart LR
-    N["Cut Audio JK"]
-    A["start_time · FLOAT<br/>end_time · FLOAT<br/>add_start_mute · BOOLEAN<br/>add_end_mute · BOOLEAN"] -->|必填| N
-    B["audio · AUDIO"] -->|可选| N
-    N -->|输出| Z["audio · AUDIO<br/>duration · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Cut Audio JK🐉 · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -123,15 +89,7 @@ flowchart LR
 
 工作流标识 `Cut Audio Loop JK`　·　菜单 `🐉 JK/🎻 Audio`
 
-```mermaid
-flowchart LR
-    N["Cut Audio Loop JK"]
-    A["audio · AUDIO<br/>fps · INT<br/>segment_frame_count · INT<br/>overlap_frame_count · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["audio · AUDIO<br/>duration · FLOAT<br/>start · FLOAT<br/>end · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Cut Audio Loop JK🐉 · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -151,15 +109,7 @@ flowchart LR
 
 工作流标识 `CR Apply LoRA Stack JK`　·　菜单 `🐉 JK/💊 LoRA`
 
-```mermaid
-flowchart LR
-    N["Apply LoRA Stack JK"]
-    A["model · MODEL<br/>clip · CLIP<br/>lora_stack · LORA_STACK"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply LoRA Stack JK🐉 · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -175,15 +125,7 @@ flowchart LR
 
 工作流标识 `CR Apply LoRA Stack Model Only JK`　·　菜单 `🐉 JK/💊 LoRA`
 
-```mermaid
-flowchart LR
-    N["Apply LoRA Stack Model Only JK"]
-    A["model · MODEL<br/>lora_stack · LORA_STACK"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply LoRA Stack Model Only JK🐉 · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -197,17 +139,7 @@ flowchart LR
 
 工作流标识 `CR LoRA Stack JK`　·　菜单 `🐉 JK/💊 LoRA`
 
-```mermaid
-flowchart LR
-    N["LoRA Stack JK"]
-    A["input_mode · COMBO<br/>lora_1 · BOOLEAN<br/>lora_name_1 · COMBO<br/>model_weight_1 · FLOAT<br/>另有 22 项"] -->|必填| N
-    B["lora_stack · LORA_STACK<br/>lora_prompt · STRING<br/>lora_metadata · STRING"] -->|可选| N
-    N -->|输出| Z["LORA_STACK<br/>LORA_PROMPT · STRING<br/>LORA_MetaData · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LoRA Stack JK🐉 · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -250,17 +182,7 @@ flowchart LR
 
 工作流标识 `CR LoRA Stack Model Only JK`　·　菜单 `🐉 JK/💊 LoRA`
 
-```mermaid
-flowchart LR
-    N["LoRA Stack Model Only JK"]
-    A["lora_1 · BOOLEAN<br/>lora_name_1 · COMBO<br/>model_weight_1 · FLOAT<br/>lora_2 · BOOLEAN<br/>另有 14 项"] -->|必填| N
-    B["lora_stack · LORA_STACK"] -->|可选| N
-    N -->|输出| Z["LORA_STACK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![LoRA Stack Model Only JK🐉 · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -291,15 +213,7 @@ flowchart LR
 
 工作流标识 `Get OrbitPoses From List JK`　·　菜单 `🐉 JK/🕒 3D`
 
-```mermaid
-flowchart LR
-    N["Get Orbit Poses From List JK"]
-    A["original_orbit_camera_poses · ORBIT_CAMPOSES<br/>indexes · STRING"] -->|必填| N
-    N -->|输出| Z["ORBIT_CAMPOSES"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Get Orbit Poses From List JK🐉 · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
